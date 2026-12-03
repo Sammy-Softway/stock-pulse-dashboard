@@ -4,7 +4,7 @@ A full-stack financial research web application and RESTful JSON API built with 
 
 ### Live Demo
 - **Web Dashboard:** [https://stock-pulse-dashboard.onrender.com/](https://stock-pulse-dashboard.onrender.com/)
-- **Sample JSON API Endpoint:** [https://onrender.com](https://onrender.com)
+- **Sample JSON API Endpoint:** [https://stock-pulse-dashboard.onrender.com/api/stock/AAPL](https://stock-pulse-dashboard.onrender.com/api/stock/AAPL)
 
 *(Note: Hosted on Render's free tier—initial requests after 15 minutes of inactivity may take ~30–50 seconds while the server wakes up.)*
 
