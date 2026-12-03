@@ -1,7 +1,7 @@
 import os
 from datetime import datetime, timezone
 
-from flask import Flask, render_template, request, flash
+from flask import Flask, render_template, request, flash, jsonify
 from dotenv import load_dotenv
 
 from finnhub_service import get_stock_dashboard_data
@@ -50,6 +50,20 @@ def format_market_cap(cap_in_millions: int | float | None) -> str:
     if cap_in_millions >= 1_000:
         return f"${cap_in_millions / 1_000:.2f}B"
     return f"${cap_in_millions:.2f}M"
+
+
+@app.route("/api/stock/<symbol>", methods=["GET"])
+def api_stock_detail(symbol: str):
+    """Return structured stock profile, quote, and news as a JSON REST response."""
+    stock_data = get_stock_dashboard_data(symbol)
+
+    if stock_data is None:
+        return jsonify({
+            "error": "Ticker symbol not found",
+            "symbol": symbol.strip().upper(),
+        }), 404
+
+    return jsonify(stock_data), 200
 
 
 if __name__ == "__main__":
