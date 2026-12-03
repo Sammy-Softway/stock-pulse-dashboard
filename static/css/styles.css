@@ -1,0 +1,8 @@
+.company-logo {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    padding: 4px;
+}
