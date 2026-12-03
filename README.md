@@ -2,6 +2,12 @@
 
 A full-stack financial research web application and RESTful JSON API built with **Python**, **Flask**, and the **Finnhub REST API**. StockPulse aggregates real-time US stock quotes, company fundamentals, and recent company news into a clean, responsive dashboard while exposing a structured JSON endpoint for programmatic consumption.
 
+### Live Demo
+- **Web Dashboard:** [https://stock-pulse-dashboard.onrender.com/](https://stock-pulse-dashboard.onrender.com/)
+- **Sample JSON API Endpoint:** [https://onrender.com](https://onrender.com)
+
+*(Note: Hosted on Render's free tier—initial requests after 15 minutes of inactivity may take ~30–50 seconds while the server wakes up.)*
+
 ---
 
 ## Key Features
