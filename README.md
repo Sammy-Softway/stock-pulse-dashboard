@@ -88,8 +88,8 @@ FLASK_DEBUG=True
 ```bash
 python app.py
 ```
-- **Web Dashboard:** Open `http://127.0.0` in your browser.
-- **JSON API Example:** Open `http://127.0.0api/stock/AAPL` to inspect the raw JSON response.
+- **Web Dashboard:** Open `http://127.0.0.1:5000` in your browser.
+- **JSON API Example:** Open `http://127.0.0.1:5000/api/stock/AAPL` to inspect the raw JSON response.
 
 ---
 
