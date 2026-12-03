@@ -100,7 +100,7 @@ Returns aggregated company profile, real-time quote, and recent news for a given
 
 **Example Request:**
 ```bash
-curl http://127.0.0api/stock/AAPL
+curl http://127.0.0.1:5000/api/stock/AAPL
 ```
 
 **Responses:**
